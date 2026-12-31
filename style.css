@@ -85,6 +85,22 @@ nav a:hover{color:var(--madder);text-decoration:underline;text-underline-offset:
 .ask:hover{border-color:var(--wine)}
 .note{margin-top:clamp(40px,5vw,64px);color:var(--soft);font-size:15px;max-width:76ch}
 
+/* sale */
+.strip{display:block;background:var(--madder);color:#fff;text-align:center;text-decoration:none;padding:9px 16px;font-size:15px;line-height:1.4}
+.strip b{font-weight:600;margin-right:8px}.strip:hover{background:var(--deep)}
+.saleband{background:var(--madder);color:#fff}
+.saleband .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px clamp(24px,4.5vw,72px);align-items:center;padding-block:clamp(26px,3vw,42px)}
+.big25{font:clamp(76px,9.5vw,136px)/.9 Marcellus,serif;display:flex;align-items:flex-end;gap:12px}
+.big25 span{font-size:.36em;line-height:1.25}
+.saleband h2{font-size:clamp(28px,3vw,40px)}.saleband p{margin-top:8px;font-size:18px;max-width:46ch}
+.saleband .btn{background:#fff;color:var(--wine);border-color:#fff}.saleband .btn:hover{background:var(--rose);border-color:var(--rose)}
+.price{color:var(--ink)}
+.price s{color:var(--soft);font-weight:400;margin-left:6px;font-size:.88em}
+.price s i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.off{position:absolute;left:0;top:0;background:var(--madder);color:#fff;font-weight:600;font-size:14px;padding:5px 11px;pointer-events:none}
+.cost{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:16px 0 18px}
+.pi .cost .price{margin:0}.save{color:var(--madder);font-weight:600}
+
 /* craft */
 .craft{background:var(--mist);padding-block:clamp(64px,9vw,128px)}
 .craft .head{display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(28px,6vw,90px);align-items:end;margin-bottom:clamp(30px,4.5vw,60px)}
@@ -196,6 +212,7 @@ label.c input{position:absolute;opacity:0}
 .total .btn{width:100%}
 
 @media(max-width:900px){
+ .saleband .wrap{grid-template-columns:minmax(0,1fr)}.saleband .btn{justify-self:start}
  .hero>picture>img,.sticks>img{position:static;height:auto;aspect-ratio:1/1.08}
  .sticks>img{aspect-ratio:1.2;object-position:72% 50%}
  .hero .wrap,.sticks .wrap{min-height:0}

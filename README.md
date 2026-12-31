@@ -7,6 +7,12 @@ Yeh website GitHub Pages par chalti hai. Koi build ya server nahin chahiye.
 2. `price:` ke aage number badlein, comma ke baghair. Misal: `price: 38000`
 3. **Commit changes** dabayein. Thori dair mein site par nayi qeemat aa jati hai.
 
+## Sale lagana ya hatana
+1. `products.js` mein `const SALE` wala hissa dekhein.
+2. Sale khatam karni ho to `on: true` ko `on: false` kar dein.
+3. `percent` discount hai, `ends` aakhri din hai (misal `"2027-01-10"`). Khali ho to sale chalti rahegi.
+4. Neeche products ki `price` hamesha asal qeemat rakhein, discount website khud lagati hai.
+
 ## Naya product
 1. Photo `img` folder mein upload karein.
 2. `products.js` mein kisi product ka poora hissa `{ ... },` copy karein, phir `id`, `name`, `price`, `pieces` aur photo ka naam badlein.

@@ -16,6 +16,19 @@
 const WHATSAPP = "923332857393";       /* order is number par aate hain */
 const SITE = "https://zorvesh.com/";   /* website ka pata */
 
+/* ---------- SALE ----------
+   Sale khatam karni ho to  on: true  ko  on: false  kar dein.
+   Neeche products ki "price" hamesha asal (sale se pehle wali) qeemat rahegi,
+   discount website khud lagati hai.
+   ends: aakhri din, misal "2027-01-10". Khali ho to sale chalti rahegi. */
+const SALE = {
+  on: true,
+  name: "New Year sale",
+  percent: 25,
+  freeDelivery: true,
+  ends: ""
+};
+
 const PRODUCTS = [
   {
     id: "mirror-diamond-set", type: "set", price: 50000,
